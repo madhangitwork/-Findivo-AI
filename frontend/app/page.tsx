@@ -9,7 +9,7 @@ import {
 
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 
-const API_URL = "http://127.0.0.1:8002";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8002";
 
 interface ShoppingProduct {
   title?: string | null;
