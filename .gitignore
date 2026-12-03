@@ -1,0 +1,40 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# Build files
+dist/
+build/
+
+# Backups
+backup-before-clerk/
+
+# IDE
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Uploaded product images
+backend/uploads/
+
+# Frontend Git history backup
+frontend-git-backup/
+
+# Local databases
+*.db
+# Uploaded product images
+backend/uploads/
+
+# Frontend Git backup
+frontend-git-backup/
